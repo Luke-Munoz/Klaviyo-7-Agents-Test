@@ -1,0 +1,6 @@
+{
+  "name": "Klaviyo Agency Drafting Board",
+  "description": "A six-agent specialized marketing team simulator utilizing Gemini to orchestrate a full Klaviyo marketing lifecycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
